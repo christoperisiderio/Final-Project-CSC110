@@ -7,7 +7,7 @@ The midterm portfolio now uses the Laravel Vue Starter Kit with Inertia, Vue, Fo
 Clone the repository and enter the project folder.
 
 ~~~sh
-git clone https://github.com/christoperisiderio/Portfolio-Activity.git
+git clone https://github.com/christoperisiderio/Portfolio-Activity.git](https://github.com/christoperisiderio/Final-Project-CSC110.git
 cd Portfolio-Activity
 ~~~
 
